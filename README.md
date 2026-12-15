@@ -106,7 +106,7 @@ Make sure Termux is accessible to SSH Manager.
 
 Download the latest APK from the repository's Releases section.
 
-[**Download Latest Release**](https://github.com/RohitSingh-04/SSH-Manager/releases)
+[**Download Latest Release**](https://github.com/Rohiyaa/SSH-Manager/releases)
 
 Install the APK on your Android device.
 
@@ -182,7 +182,7 @@ SSH Manager includes an execution logging system to help diagnose installation a
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/RohitSingh-04/SSH-Manager.git
+git clone https://github.com/Rohiyaa/SSH-Manager.git
 
 cd SSH-Manager
 ```
@@ -296,6 +296,6 @@ Add your chosen open-source license here before distributing the project.
 
 ---
 
-**Developed by [Rohit Singh](https://github.com/RohitSingh-04)**
+**Developed by [Rohit Singh](https://github.com/Rohiyaa)**
 
-[GitHub Repository](https://github.com/RohitSingh-04/SSH-Manager) • [Report an Issue](https://github.com/RohitSingh-04/SSH-Manager/issues) • [Releases](https://github.com/RohitSingh-04/SSH-Manager/releases)
+[GitHub Repository](https://github.com/Rohiyaa/SSH-Manager) • [Report an Issue](https://github.com/Rohiyaa/SSH-Manager/issues) • [Releases](https://github.com/Rohiyaa/SSH-Manager/releases)
